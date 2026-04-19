@@ -1,0 +1,88 @@
+import { Translation } from "./types";
+
+export const translations: Record<'ar' | 'en', Translation> = {
+  ar: {
+    nav: {
+      home: "الرئيسية",
+      about: "عن الدكتور",
+      specialties: "التخصصات",
+      affiliations: "الارتباطات",
+      contact: "اتصل بنا",
+    },
+    home: {
+      heroTitle: "د. أكرم أمين السقاف",
+      heroSubtitle: "استشاري أول جراحة الكلى والمسالك البولية وزراعة الكلى",
+      ctaPrimary: "حجز موعد",
+      ctaSecondary: "تعرف أكثر",
+      introTitle: "رعاية طبية متميزة بأحدث التقنيات",
+      introBody: "يقدم الدكتور أكرم أمين السقاف خبرة تمتد لأكثر من 20 عاماً في مجال جراحة المسالك البولية وزراعة الكلى، مع التركيز على تقديم رعاية شخصية وشاملة لكل مريض باستخدام أحدث التقنيات الجراحية العالمية.",
+      specialtiesTitle: "مجالات التخصص",
+      trustTitle: "لماذا تختارنا؟",
+      experienceYears: "20+ سنة خبرة",
+      expertiseTitle: "كفاءة أكاديمية وعملية",
+    },
+    about: {
+      title: "عن الدكتور أكرم السقاف",
+      bio: "الدكتور أكرم أمين السقاف هو استشاري أول بارز في جراحة المسالك البولية وزراعة الكلى. حصل على تدريبه المتقدم في كبرى المستشفيات العالمية، ويشغل حالياً مناصب استشارية وأكاديمية هامة في صنعاء.",
+      education: "الخلفية الأكاديمية والشهادات",
+      philosophy: "فلسفة العلاج ورؤية الرعاية",
+    },
+    contact: {
+      title: "تواصل معنا",
+      formName: "الاسم الكامل",
+      formEmail: "البريد الإلكتروني",
+      formMessage: "رسالتك",
+      submit: "إرسال",
+      info: "معلومات الاتصال",
+      address: "اليمن، صنعاء، شارع الستين الغربي، برج الستين الطبي، جوار مستشفى آزال",
+      phone: "+967 781010222",
+      workingHours: "السبت - الأربعاء: 3 مساءً - 5 مساءً",
+    },
+    footer: {
+      rights: "جميع الحقوق محفوظة © 2024 د. أكرم أمين السقاف",
+      links: "روابط سريعة",
+    },
+  },
+  en: {
+    nav: {
+      home: "Home",
+      about: "About Doctor",
+      specialties: "Specialties",
+      affiliations: "Affiliations",
+      contact: "Contact",
+    },
+    home: {
+      heroTitle: "Dr. Akram Amin Al-Saggaf",
+      heroSubtitle: "Senior Consultant Urology & Kidney Transplantation",
+      ctaPrimary: "Book Appointment",
+      ctaSecondary: "Learn More",
+      introTitle: "Advanced Medical Care with Precision",
+      introBody: "Dr. Akram Amin Al-Saggaf offers over 20 years of expertise in urology and kidney transplantation, focusing on providing personalized and comprehensive care using the latest global surgical techniques.",
+      specialtiesTitle: "Specialties",
+      trustTitle: "Why Choose Us?",
+      experienceYears: "20+ Years Exp",
+      expertiseTitle: "Academic & Clinical Excellence",
+    },
+    about: {
+      title: "About Dr. Akram Al-Saggaf",
+      bio: "Dr. Akram Amin Al-Saggaf is a prominent senior consultant in urological surgery and kidney transplantation. He received his advanced training at leading international hospitals and currently holds significant consultant and academic positions in Sana'a.",
+      education: "Academic Background & Certifications",
+      philosophy: "Treatment Philosophy & Care Vision",
+    },
+    contact: {
+      title: "Contact Us",
+      formName: "Full Name",
+      formEmail: "Email Address",
+      formMessage: "Your Message",
+      submit: "Send Message",
+      info: "Contact Information",
+      address: "Yemen, Sana'a, West Sixty St, Al-Sitteen Medical Tower, next to Azal Hospital",
+      phone: "+967 781010222",
+      workingHours: "Sat - Wed: 3 PM - 5 PM",
+    },
+    footer: {
+      rights: "All rights reserved © 2024 Dr. Akram Amin Al-Saggaf",
+      links: "Quick Links",
+    },
+  },
+};

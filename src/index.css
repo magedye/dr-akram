@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Cairo", "Noto Kufi Arabic", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-medical-blue: #D4AF37;
+  --color-medical-dark: #B8860B;
+  --color-medical-light: #1A1A1A;
+  
+  --color-gold: #D4AF37;
+  --color-gold-light: #F2D47E;
+  --color-black: #050505;
+  --color-black-accent: #121212;
+  
+  --shadow-premium: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-premium-hover: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+@utility container-custom {
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-200 bg-black selection:bg-gold/20;
+    font-family: var(--font-sans);
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-arabic);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-bold text-white;
+  }
+}
+
+.frosted-glass {
+  background: rgba(10, 10, 10, 0.8);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 30%, #1A1A1A 0%, #050505 100%);
+}
+
+.medical-card {
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  box-shadow: var(--shadow-premium);
+  @apply rounded-xl transition-all duration-300;
+}
+
+.medical-card:hover {
+  @apply -translate-y-1 border-gold/40;
+  background: rgba(30, 30, 30, 0.8);
+  box-shadow: var(--shadow-premium-hover);
+}
+
+.language-pill {
+  @apply border border-gold/30 rounded-full p-0.5 bg-black/40 flex items-center;
+}
+
+.glass-header {
+  @apply fixed top-0 left-0 right-0 z-50 transition-all duration-300;
+}
+
+.glass-header-solid {
+  @apply bg-black/90 backdrop-blur-xl shadow-lg border-b border-gold/10;
+}
+
+.section-padding {
+  @apply py-20 lg:py-32;
+}
+
+.premium-card {
+  background: rgba(15, 15, 15, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  box-shadow: var(--shadow-premium);
+  @apply rounded-xl transition-all duration-300 p-8;
+}
+
+.premium-card:hover {
+  @apply -translate-y-1 border-gold/30;
+  box-shadow: var(--shadow-premium-hover);
+}
